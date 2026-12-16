@@ -42,4 +42,4 @@ Worker 2 (Docs): Update SKILL.md and README with --format flag docs. Files: skil
 - Always TDD: red-green-refactor, `make validate` before commit
 - `uv` only (never pip)
 - Protected main: feature branches + squash-merge PRs
-- Bump plugin version when modifying `plugins/<name>/` files
+- Bump the plugin version when modifying `.claude-plugin/`, `hooks/`, `skills/`, or `src/`; the version is tracked in `.claude-plugin/plugin.json` and `pyproject.toml`.
